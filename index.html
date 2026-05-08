@@ -1,0 +1,70 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Neon School Schedule</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="backgroundGlow"></div>
+
+<header>
+    <h1>L3 SODC SCHEDULE</h1>
+    <p>Learn and Grow</p>
+</header>
+
+<section class="days-container">
+
+    <div class="day-card monday" onclick="showSchedule('monday')">
+        <div class="popup-text">Click To Open</div>
+        <h2>Monday</h2>
+        <p class="day-reason">Start your week with clear focus and plan each lesson ahead.</p>
+    </div>
+
+    <div class="day-card tuesday" onclick="showSchedule('tuesday')">
+        <div class="popup-text">Click To Open</div>
+        <h2>Tuesday</h2>
+        <p class="day-reason">Keep momentum going by following a consistent study rhythm.</p>
+    </div>
+
+    <div class="day-card wednesday" onclick="showSchedule('wednesday')">
+        <div class="popup-text">Click To Open</div>
+        <h2>Wednesday</h2>
+        <p class="day-reason">Midweek balance helps you stay on track and avoid burnout.</p>
+    </div>
+
+    <div class="day-card thursday" onclick="showSchedule('thursday')">
+        <div class="popup-text">Click To Open</div>
+        <h2>Thursday</h2>
+        <p class="day-reason">Review progress and prepare for the final push of the week.</p>
+    </div>
+
+    <div class="day-card friday" onclick="showSchedule('friday')">
+        <div class="popup-text">Click To Open</div>
+        <h2>Friday</h2>
+        <p class="day-reason">Finish strong with clear goals and a confident wrap-up.</p>
+    </div>
+
+</section>
+
+<!-- Schedule Modal -->
+<div class="modal" id="scheduleModal">
+
+    <div class="modal-content">
+
+        <span class="closeBtn" onclick="closeModal()">&times;</span>
+
+        <h2 id="dayTitle">Day Schedule</h2>
+
+        <div id="lessonList"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

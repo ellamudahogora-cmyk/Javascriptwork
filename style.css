@@ -1,0 +1,238 @@
+/* style.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:white;
+    min-height:100vh;
+    overflow-x:hidden;
+    color:black;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px 20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#007bff;
+    text-shadow:
+    0 0 10px rgba(0,123,255,0.5),
+    0 0 20px rgba(0,123,255,0.3),
+    0 0 40px rgba(0,123,255,0.2);
+}
+
+header p{
+    margin-top:10px;
+    color:#666;
+    font-size:1.1rem;
+}
+
+.days-container{
+    width:100%;
+    max-width:700px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding:10px 0;
+}
+
+.day-card{
+    position:relative;
+    width:100%;
+    background:rgba(0,0,0,0.04);
+    border:2px solid #007bff;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:flex-start;
+    cursor:pointer;
+    overflow:hidden;
+    transition:0.4s;
+    padding:28px 22px;
+    box-shadow:
+    0 0 10px rgba(0,123,255,0.3),
+    0 0 20px rgba(0,123,255,0.1);
+}
+
+.day-card h2{
+    font-size:1.9rem;
+    margin-bottom:12px;
+    color:#000;
+}
+
+.day-reason{
+    color:#000;
+    font-size:0.95rem;
+    line-height:1.5;
+    margin-top:6px;
+    max-width:240px;
+}
+.day-card:hover{
+    transform:translateY(-10px) scale(1.04);
+}
+
+.monday:hover{
+    box-shadow:
+    0 0 15px #ff6b6b,
+    0 0 40px #ff6b6b;
+}
+
+.tuesday:hover{
+    box-shadow:
+    0 0 15px #4ecdc4,
+    0 0 40px #4ecdc4;
+}
+
+.wednesday:hover{
+    box-shadow:
+    0 0 15px #45b7d1,
+    0 0 40px #45b7d1;
+}
+
+.thursday:hover{
+    box-shadow:
+    0 0 15px #f9ca24,
+    0 0 40px #f9ca24;
+}
+
+.friday:hover{
+    box-shadow:
+    0 0 15px #6c5ce7,
+    0 0 40px #6c5ce7;
+}
+
+.day-card h2{
+    font-size:2rem;
+    z-index:2;
+}
+
+.popup-text{
+    position:absolute;
+    top:15px;
+    right:20px;
+    left:auto;
+    background:#007bff;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:0.8rem;
+    color:#000;
+    box-shadow:0 0 10px rgba(0,123,255,0.5);
+    animation:float 2s infinite ease-in-out;
+    cursor:pointer;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-6px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.8);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.modal-content{
+    width:100%;
+    max-width:700px;
+    background:linear-gradient(180deg, #d4f1ff 0%, #b6e1ff 100%);
+    border:2px solid #007bff;
+    border-radius:20px;
+    padding:30px;
+    animation:popup 0.4s ease;
+    box-shadow:
+    0 0 20px rgba(0,123,255,0.3),
+    0 0 50px rgba(0,123,255,0.1);
+}
+
+@keyframes popup{
+    from{
+        transform:scale(0.7);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.closeBtn{
+    float:right;
+    font-size:2rem;
+    cursor:pointer;
+    color:#ff4b4b;
+}
+
+#dayTitle{
+    margin-bottom:25px;
+    color:#000;
+    text-align:center;
+    font-size:2rem;
+}
+
+.lesson{
+    background:rgba(255,255,255,0.6);
+    border-left:5px solid #007bff;
+    margin-bottom:18px;
+    padding:18px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.lesson:hover{
+    transform:translateX(10px);
+    background:rgba(255,255,255,0.8);
+}
+
+.lesson h3{
+    color:#000;
+    margin-bottom:8px;
+}
+
+.lesson p{
+    color:#000;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .day-card{
+        height:140px;
+    }
+
+    .day-card h2{
+        font-size:1.5rem;
+    }
+
+}
